@@ -1,6 +1,5 @@
 ﻿using BusinessLogic;
 using Microsoft.AspNetCore.Mvc;
-using Microsoft.Identity.Client;
 using Model.Setup.Blog;
 using PresentationLayer.Resources;
 
