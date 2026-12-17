@@ -31,6 +31,7 @@ namespace PresentationLayer.Service;
             }, ServiceLifetime.Transient);
             return services;
         }
+
         #endregion
 
         #region AddBusinessLogicServices
