@@ -34,7 +34,6 @@ namespace PresentationLayer.Service;
 
         #endregion
 
-
         #region AddBusinessLogicServices
 
         private static IServiceCollection AddBusinessLogicServices(this IServiceCollection services)
