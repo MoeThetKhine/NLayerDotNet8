@@ -3,8 +3,8 @@ using Microsoft.AspNetCore.Mvc;
 using Model.Setup.Blog;
 using PresentationLayer.Resources;
 
-namespace PresentationLayer.Controllers
-{
+namespace PresentationLayer.Controllers;
+
     [Route("api/[controller]")]
     [ApiController]
     public class BlogController : BaseController
@@ -86,4 +86,3 @@ namespace PresentationLayer.Controllers
 
 
     }
-}
