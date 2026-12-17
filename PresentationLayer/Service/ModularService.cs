@@ -42,6 +42,7 @@ namespace PresentationLayer.Service;
             services.AddScoped<BL_Blog>();
             return services;
         }
+
         #endregion
 
         #region AddDataAccessService
