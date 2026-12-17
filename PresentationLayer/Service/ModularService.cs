@@ -3,8 +3,8 @@ using DataAccess;
 using DbService;
 using Microsoft.EntityFrameworkCore;
 
-namespace PresentationLayer.Service
-{
+namespace PresentationLayer.Service;
+
     public static class ModularService
     {
         #region AddServices
@@ -61,4 +61,3 @@ namespace PresentationLayer.Service
 
         #endregion
     }
-}
