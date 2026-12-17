@@ -1,6 +1,4 @@
-﻿
-
-namespace PresentationLayer.Service;
+﻿namespace PresentationLayer.Service;
 
     public static class ModularService
     {
