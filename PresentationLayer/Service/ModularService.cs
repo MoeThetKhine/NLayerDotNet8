@@ -45,6 +45,7 @@ namespace PresentationLayer.Service;
         #endregion
 
         #region AddDataAccessService
+
         private static IServiceCollection AddDataAccessService(this IServiceCollection services)
         {
             services.AddScoped<DA_Blog>();
