@@ -1,6 +1,4 @@
-﻿namespace PresentationLayer
-{
-	public class GlobalUsing
+﻿	public class GlobalUsing
 	{
 	}
 }
