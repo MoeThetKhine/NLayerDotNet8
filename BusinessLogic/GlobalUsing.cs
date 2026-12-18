@@ -1,3 +1,1 @@
-﻿internal class GlobalUsing
-{
-}
+﻿
