@@ -1,5 +1,5 @@
-﻿namespace PresentationLayer.Controllers
-{
+﻿namespace PresentationLayer.Controllers;
+
     [Route("api/[controller]")]
     [ApiController]
     public class BaseController : ControllerBase
@@ -21,4 +21,3 @@
             return StatusCode(202, MessageResource.DeleteSuccess);
         }
     }
-}
