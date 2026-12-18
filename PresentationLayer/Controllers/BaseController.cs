@@ -23,11 +23,16 @@
 
 	#endregion
 
+	#region Updated
+
 	protected IActionResult Updated()
         {
             return StatusCode(202, MessageResource.SaveSuccess);
         }
-        protected IActionResult Deleted()
+
+	#endregion
+
+	protected IActionResult Deleted()
         {
             return StatusCode(202, MessageResource.DeleteSuccess);
         }
