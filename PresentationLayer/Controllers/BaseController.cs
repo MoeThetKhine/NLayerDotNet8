@@ -1,6 +1,4 @@
-﻿using Newtonsoft.Json;
-
-namespace PresentationLayer.Controllers
+﻿namespace PresentationLayer.Controllers
 {
     [Route("api/[controller]")]
     [ApiController]
