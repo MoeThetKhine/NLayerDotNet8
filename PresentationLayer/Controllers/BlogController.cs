@@ -1,8 +1,4 @@
-﻿global using Microsoft.AspNetCore.Mvc;
-global using Model.Setup.Blog;
-global using PresentationLayer.Resources;
-
-namespace PresentationLayer.Controllers;
+﻿namespace PresentationLayer.Controllers;
 
     [Route("api/[controller]")]
     [ApiController]
