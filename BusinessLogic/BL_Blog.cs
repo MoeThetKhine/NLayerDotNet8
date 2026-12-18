@@ -27,6 +27,7 @@ namespace BusinessLogic;
 
 	#endregion
 
+	#region CreateBlog
 
 	public async Task<int> CreateBlog(BlogRequestModel requestModel)
         {
@@ -46,7 +47,10 @@ namespace BusinessLogic;
                 throw new Exception(ex.Message);
             }
         }
-        public async Task<int> PatchBlog(BlogRequestModel requestModel,int id)
+
+	#endregion
+
+	public async Task<int> PatchBlog(BlogRequestModel requestModel,int id)
         {
             try
             {
