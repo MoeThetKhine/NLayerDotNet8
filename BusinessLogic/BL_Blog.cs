@@ -1,7 +1,4 @@
-﻿global using DataAccess;
-global using Model.Setup.Blog;
-
-namespace BusinessLogic;
+﻿namespace BusinessLogic;
 
     public class BL_Blog
     {
