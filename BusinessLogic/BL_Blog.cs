@@ -1,8 +1,8 @@
 ﻿using DataAccess;
 using Model.Setup.Blog;
 
-namespace BusinessLogic
-{
+namespace BusinessLogic;
+
     public class BL_Blog
     {
         private readonly DA_Blog _dA_Blog;
@@ -69,4 +69,3 @@ namespace BusinessLogic
             }
         }
     }
-}
