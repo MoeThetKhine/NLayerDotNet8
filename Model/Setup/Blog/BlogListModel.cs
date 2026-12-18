@@ -1,6 +1,4 @@
-﻿using System.Threading.Tasks;
-
-namespace Model.Setup.Blog
+﻿namespace Model.Setup.Blog
 {
     public class BlogListModel
     {
