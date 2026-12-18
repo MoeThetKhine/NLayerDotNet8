@@ -1,5 +1,5 @@
-﻿using DataAccess;
-using Model.Setup.Blog;
+﻿global using DataAccess;
+global using Model.Setup.Blog;
 
 namespace BusinessLogic;
 
