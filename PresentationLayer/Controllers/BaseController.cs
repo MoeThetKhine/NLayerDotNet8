@@ -14,11 +14,16 @@
 
 	#endregion
 
+	#region Created
+
 	protected IActionResult Created()
         {
             return StatusCode(201, MessageResource.SaveSuccess);
         }
-        protected IActionResult Updated()
+
+	#endregion
+
+	protected IActionResult Updated()
         {
             return StatusCode(202, MessageResource.SaveSuccess);
         }
