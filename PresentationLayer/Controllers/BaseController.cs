@@ -4,11 +4,17 @@
     [ApiController]
     public class BaseController : ControllerBase
     {
-        protected IActionResult Content(object? obj)
+
+	#region Content 
+
+	protected IActionResult Content(object? obj)
         {
            return StatusCode(200,JsonConvert.SerializeObject(obj));
         }
-        protected IActionResult Created()
+
+	#endregion
+
+	protected IActionResult Created()
         {
             return StatusCode(201, MessageResource.SaveSuccess);
         }
