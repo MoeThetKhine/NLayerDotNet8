@@ -50,6 +50,8 @@ namespace BusinessLogic;
 
 	#endregion
 
+	#region PatchBlog
+
 	public async Task<int> PatchBlog(BlogRequestModel requestModel,int id)
         {
             try
@@ -65,7 +67,9 @@ namespace BusinessLogic;
             }
 
         }
-        public async Task<int> DeleteBlog(int id)
+
+	#endregion
+	public async Task<int> DeleteBlog(int id)
         {
             try
             {
