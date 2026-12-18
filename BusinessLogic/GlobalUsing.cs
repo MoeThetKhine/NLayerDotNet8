@@ -1,6 +1,4 @@
-﻿using System.Threading.Tasks;
-
-namespace BusinessLogic
+﻿namespace BusinessLogic
 {
 	internal class GlobalUsing
 	{
