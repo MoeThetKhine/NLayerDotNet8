@@ -10,7 +10,10 @@ namespace BusinessLogic;
         {
             _dA_Blog = dA_Blog;
         }
-        public async Task<BlogListModel> GetBlogs()
+
+	#region GetBlogsAsync
+
+	public async Task<BlogListModel> GetBlogs()
         {
             try
             {
@@ -21,7 +24,11 @@ namespace BusinessLogic;
                 throw new Exception(ex.Message);
             }
         }
-        public async Task<int> CreateBlog(BlogRequestModel requestModel)
+
+	#endregion
+
+
+	public async Task<int> CreateBlog(BlogRequestModel requestModel)
         {
             try
             {
