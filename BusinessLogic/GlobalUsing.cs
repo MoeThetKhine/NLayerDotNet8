@@ -1,5 +1,3 @@
-﻿namespace BusinessLogic;
-
-internal class GlobalUsing
+﻿internal class GlobalUsing
 {
 }
