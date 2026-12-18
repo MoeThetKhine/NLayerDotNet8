@@ -1,5 +1,4 @@
 ﻿using Newtonsoft.Json;
-using PresentationLayer.Resources;
 
 namespace PresentationLayer.Controllers
 {
