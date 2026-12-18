@@ -1,5 +1,3 @@
-using DbService;
-using Microsoft.EntityFrameworkCore;
 using PresentationLayer.Service;
 
 var builder = WebApplication.CreateBuilder(args);
