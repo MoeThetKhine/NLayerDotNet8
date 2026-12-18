@@ -69,6 +69,9 @@ namespace BusinessLogic;
         }
 
 	#endregion
+
+	#region DeleteBlog
+
 	public async Task<int> DeleteBlog(int id)
         {
             try
@@ -83,4 +86,7 @@ namespace BusinessLogic;
                 throw new Exception(ex.Message);
             }
         }
-    }
+
+	#endregion
+
+}
