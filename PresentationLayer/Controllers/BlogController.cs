@@ -1,6 +1,6 @@
-﻿using Microsoft.AspNetCore.Mvc;
-using Model.Setup.Blog;
-using PresentationLayer.Resources;
+﻿global using Microsoft.AspNetCore.Mvc;
+global using Model.Setup.Blog;
+global using PresentationLayer.Resources;
 
 namespace PresentationLayer.Controllers;
 
