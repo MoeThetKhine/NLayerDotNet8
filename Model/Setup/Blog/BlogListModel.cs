@@ -1,6 +1,10 @@
 ﻿namespace Model.Setup.Blog;
 
-    public class BlogListModel
+#region BlogListModel
+
+public class BlogListModel
     {
         public List<BlogModel> DataLst { get; set; }
     }
+
+#endregion
